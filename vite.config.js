@@ -6,5 +6,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss()
-  ]
+  ],
+  preview: {
+    allowedHosts: ['parkease1.onrender.com']
+  }
 })
